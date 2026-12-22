@@ -15,6 +15,7 @@ My current focus is making local language models easier to trust. In Fieldnote, 
 | [**Fieldnote**](https://github.com/Marsh-bambusha/multi-agent-research) | Research a topic, inspect claim-by-claim evidence, and download a Markdown report without a paid API key. | Python, Ollama, Qwen, DuckDuckGo |
 | [**Track a Bit**](https://github.com/Marsh-bambusha/track-a-bit-android) | Log meals, hydration, and workouts offline and follow weight trends on Android. | Kotlin, Jetpack Compose, Room |
 | [**Expense Tracker**](https://github.com/Marsh-bambusha/expense-tracker) | Track personal spending in a local dashboard with records stored on your own computer. | Python, Streamlit, pandas, SQLite |
+| [**Anime Archive**](https://github.com/Marsh-bambusha/anime-archive) | Track episodes, rate seasons, and discover new anime. [Open the live app](https://marsh-bambusha.github.io/anime-archive/) | HTML, CSS, JavaScript, IndexedDB |
 
 ## Skills
 
